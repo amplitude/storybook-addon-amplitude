@@ -1,3 +1,23 @@
+# v3.0.1 (Wed Dec 16 2026)
+
+:tada: This release contains work from a new contributor! :tada:
+
+Thank you, null[@amplilakshmanan](https://github.com/amplilakshmanan), for all your work!
+
+#### 🐛 Bug Fix
+
+- UI-16109 Fix release publishing: npmjs registry and Node 24 [#81](https://github.com/amplitude/storybook-addon-amplitude/pull/81) ([@jimmynotjim](https://github.com/jimmynotjim))
+- SECENG-7700 [security] pinning actions and docker images [#78](https://github.com/amplitude/storybook-addon-amplitude/pull/78) ([@amplilakshmanan](https://github.com/amplilakshmanan))
+- chore: set the registry to fix releases [#73](https://github.com/amplitude/storybook-addon-amplitude/pull/73) ([@jimmynotjim](https://github.com/jimmynotjim))
+- chore: switch to trusted publishing [#72](https://github.com/amplitude/storybook-addon-amplitude/pull/72) ([@jimmynotjim](https://github.com/jimmynotjim))
+
+#### Authors: 2
+
+- [@amplilakshmanan](https://github.com/amplilakshmanan)
+- Jimmy Wilson ([@jimmynotjim](https://github.com/jimmynotjim))
+
+---
+
 # v3.0.0 (Thu Dec 11 2025)
 
 :tada: This release contains work from a new contributor! :tada:
