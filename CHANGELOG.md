@@ -1,3 +1,15 @@
+# v3.0.2 (Wed Dec 16 2026)
+
+#### 🐛 Bug Fix
+
+- UI-16109 Upgrade vulnerable dependencies (Storybook 9.1.21, Vite 6.4.6) [#80](https://github.com/amplitude/storybook-addon-amplitude/pull/80) ([@jimmynotjim](https://github.com/jimmynotjim))
+
+#### Authors: 1
+
+- Jimmy Wilson ([@jimmynotjim](https://github.com/jimmynotjim))
+
+---
+
 # v3.0.1 (Wed Dec 16 2026)
 
 :tada: This release contains work from a new contributor! :tada:
