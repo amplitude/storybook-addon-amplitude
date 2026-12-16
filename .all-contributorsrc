@@ -100,6 +100,15 @@
       "contributions": [
         "review"
       ]
+    },
+    {
+      "login": "amplilakshmanan",
+      "name": "amplilakshmanan",
+      "avatar_url": "https://avatars.githubusercontent.com/u/196702744?v=4",
+      "profile": "https://github.com/amplilakshmanan",
+      "contributions": [
+        "infra"
+      ]
     }
   ],
   "contributorsPerLine": 7,

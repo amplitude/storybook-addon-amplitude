@@ -202,6 +202,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
   </tr>
   <tr>
     <td align="center"><a href="https://github.com/vuamp"><img src="https://avatars.githubusercontent.com/u/111805785?v=4?s=100" width="100px;" alt=""/><br /><sub><b>Vu Nguyen</b></sub></a><br /><a href="https://github.com/jimmynotjim/@amplitude/storybook-addon-amplitude/pulls?q=is%3Apr+reviewed-by%3Avuamp" title="Reviewed Pull Requests">👀</a></td>
+    <td align="center"><a href="https://github.com/amplilakshmanan"><img src="https://avatars.githubusercontent.com/u/196702744?v=4?s=100" width="100px;" alt=""/><br /><sub><b>amplilakshmanan</b></sub></a><br /><a href="#infra-amplilakshmanan" title="Infrastructure (Hosting, Build-Tools, etc)">🚇</a></td>
   </tr>
 </table>
 
