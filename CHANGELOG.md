@@ -1,3 +1,15 @@
+# v3.0.3 (Thu Dec 17 2026)
+
+#### 🐛 Bug Fix
+
+- UI-16222 Upgrade Storybook dev dependencies to 10.6.10 [#82](https://github.com/amplitude/storybook-addon-amplitude/pull/82) ([@jimmynotjim](https://github.com/jimmynotjim))
+
+#### Authors: 1
+
+- Jimmy Wilson ([@jimmynotjim](https://github.com/jimmynotjim))
+
+---
+
 # v3.0.2 (Wed Dec 16 2026)
 
 #### 🐛 Bug Fix
