@@ -1,3 +1,15 @@
+# v3.2.0 (Thu Dec 17 2026)
+
+#### 🚀 Enhancement
+
+- Bump @babel/core from 7.27.4 to 7.29.17 [#90](https://github.com/amplitude/storybook-addon-amplitude/pull/90) ([@dependabot[bot]](https://github.com/dependabot[bot]))
+
+#### Authors: 1
+
+- [@dependabot[bot]](https://github.com/dependabot[bot])
+
+---
+
 # v3.1.0 (Thu Dec 17 2026)
 
 #### 🚀 Enhancement
