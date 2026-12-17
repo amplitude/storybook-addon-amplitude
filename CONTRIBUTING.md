@@ -6,7 +6,7 @@ For more information about what this addon does and how to use it, check out our
 
 ## Development Setup
 
-Use Node.js 20.19+ on the 20.x line, or Node.js 22.12 or newer, to run Storybook 10.
+Use Node.js 24, matching release CI.
 
 1. Fork and clone the repository:
 
@@ -15,21 +15,24 @@ Use Node.js 20.19+ on the 20.x line, or Node.js 22.12 or newer, to run Storybook
    cd storybook-addon-amplitude
    ```
 
-2. Install dependencies:
+2. Set up Corepack and install dependencies:
 
    ```bash
-   yarn install
+   npm install --global --ignore-scripts corepack@0.36.0
+   corepack enable pnpm
+   corepack install
+   pnpm install --frozen-lockfile --ignore-scripts
    ```
 
 3. Build the project:
 
    ```bash
-   yarn build
+   pnpm run build
    ```
 
 4. For development with watch mode:
    ```bash
-   yarn build:watch
+   pnpm run build:watch
    ```
 
 ## Development Workflow
@@ -43,13 +46,13 @@ Use Node.js 20.19+ on the 20.x line, or Node.js 22.12 or newer, to run Storybook
 2. Make your changes and ensure the code builds:
 
    ```bash
-   yarn build
+   pnpm run build
    ```
 
 3. Run linting:
 
    ```bash
-   yarn lint
+   pnpm run lint
    ```
 
 4. Commit your changes following conventional commits format:
@@ -104,7 +107,7 @@ If no label is added, Auto will determine the version bump based on your commit 
 ## Code Style
 
 - We use Prettier for code formatting
-- Run `yarn lint:fix` to automatically fix formatting issues
+- Run `pnpm run lint:fix` to automatically fix formatting issues
 - TypeScript is required for all new code
 - Follow the existing code style and patterns
 

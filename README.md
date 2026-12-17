@@ -48,8 +48,8 @@ In the top right-hand corner, click the Create Project button and follow the ins
 Next, install the package as a devDependency in your project:
 
 ```console
-# Using yarn
-yarn add @amplitude/storybook-addon-amplitude --dev
+# Using pnpm
+pnpm add @amplitude/storybook-addon-amplitude --save-dev
 
 # Using npm
 npm install @amplitude/storybook-addon-amplitude --save-dev
