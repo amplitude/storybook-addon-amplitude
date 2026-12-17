@@ -1,3 +1,15 @@
+# v3.0.5 (Thu Dec 17 2026)
+
+#### 🐛 Bug Fix
+
+- chore(deps): update zx, min-document and webpack in pnpm lockfile [#89](https://github.com/amplitude/storybook-addon-amplitude/pull/89) ([@jimmynotjim](https://github.com/jimmynotjim))
+
+#### Authors: 1
+
+- Jimmy Wilson ([@jimmynotjim](https://github.com/jimmynotjim))
+
+---
+
 # v3.0.4 (Thu Dec 17 2026)
 
 #### 🐛 Bug Fix
