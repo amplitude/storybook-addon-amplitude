@@ -1,3 +1,15 @@
+# v3.0.4 (Thu Dec 17 2026)
+
+#### 🐛 Bug Fix
+
+- UI-16222 Migrate to pnpm and enforce 7-day minimum release age [#83](https://github.com/amplitude/storybook-addon-amplitude/pull/83) ([@jimmynotjim](https://github.com/jimmynotjim))
+
+#### Authors: 1
+
+- Jimmy Wilson ([@jimmynotjim](https://github.com/jimmynotjim))
+
+---
+
 # v3.0.3 (Thu Dec 17 2026)
 
 #### 🐛 Bug Fix
