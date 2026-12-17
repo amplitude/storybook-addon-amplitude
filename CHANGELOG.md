@@ -1,3 +1,15 @@
+# v3.1.0 (Thu Dec 17 2026)
+
+#### 🚀 Enhancement
+
+- Bump terser from 5.43.1 to 5.51.4 [#86](https://github.com/amplitude/storybook-addon-amplitude/pull/86) ([@dependabot[bot]](https://github.com/dependabot[bot]))
+
+#### Authors: 1
+
+- [@dependabot[bot]](https://github.com/dependabot[bot])
+
+---
+
 # v3.0.6 (Thu Dec 17 2026)
 
 #### 🐛 Bug Fix
