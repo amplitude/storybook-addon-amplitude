@@ -1,3 +1,15 @@
+# v3.2.1 (Thu Dec 17 2026)
+
+#### 🐛 Bug Fix
+
+- chore(deps): update ajv 8.12.0 to 8.20.0 in pnpm lockfile [#92](https://github.com/amplitude/storybook-addon-amplitude/pull/92) ([@jimmynotjim](https://github.com/jimmynotjim))
+
+#### Authors: 1
+
+- Jimmy Wilson ([@jimmynotjim](https://github.com/jimmynotjim))
+
+---
+
 # v3.2.0 (Thu Dec 17 2026)
 
 #### 🚀 Enhancement
