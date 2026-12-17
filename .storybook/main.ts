@@ -22,7 +22,6 @@ const config: StorybookConfig = {
     options: {},
   },
 
-  // Storybook 9 specific configurations
   typescript: {
     check: false, // Disable type checking during build for faster builds
   },

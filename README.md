@@ -9,14 +9,14 @@ Read the [blog post here](https://amplitude.engineering/product-analytics-for-st
 ## Prerequisites
 
 - Node.js 20 or higher
-- Storybook 9.0 or higher
+- Storybook 9 or 10 (Storybook 10 requires Node.js 20.19+ on the 20.x line, or Node.js 22.12 or newer)
 - An Amplitude account (free tier available)
 
 ## Version Compatibility
 
 | Storybook Version | Addon Version |
 | ----------------- | ------------- |
-| 9.x               | 3.x           |
+| 9.x, 10.x         | 3.x           |
 | 8.x               | >= 2.1.0      |
 | 7.x               | 2.0.0-2.0.1   |
 | 6.x               | 1.x           |

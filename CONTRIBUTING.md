@@ -6,6 +6,8 @@ For more information about what this addon does and how to use it, check out our
 
 ## Development Setup
 
+Use Node.js 20.19+ on the 20.x line, or Node.js 22.12 or newer, to run Storybook 10.
+
 1. Fork and clone the repository:
 
    ```bash
