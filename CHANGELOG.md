@@ -1,3 +1,15 @@
+# v3.0.6 (Thu Dec 17 2026)
+
+#### 🐛 Bug Fix
+
+- chore(deps): override tmp to 0.2.7 under external-editor [#91](https://github.com/amplitude/storybook-addon-amplitude/pull/91) ([@jimmynotjim](https://github.com/jimmynotjim))
+
+#### Authors: 1
+
+- Jimmy Wilson ([@jimmynotjim](https://github.com/jimmynotjim))
+
+---
+
 # v3.0.5 (Thu Dec 17 2026)
 
 #### 🐛 Bug Fix
