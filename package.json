@@ -12,6 +12,7 @@
     "url": "git+https://github.com/amplitude/storybook-addon-amplitude.git"
   },
   "type": "module",
+  "packageManager": "pnpm@11.29.0+sha512.d913f9b37cd5fe6780052e809774edabb7bdcf69a6e6d9b8fd3b38bc052fa8a7d891b6c201a38fb504a07ffce2e5e8c262ef54fb8f57db62f22d353a30bc8a96",
   "author": {
     "name": "Jimmy Wilson",
     "email": "jimmy@amplitude.com"
@@ -33,21 +34,21 @@
     "*.d.ts"
   ],
   "scripts": {
-    "build": "concurrently \"yarn build:babel\" \"yarn build:typescript\"",
-    "build:babel": "concurrently \"yarn build:babel:cjs\" \"yarn build:babel:esm\"",
+    "build": "concurrently \"pnpm run build:babel\" \"pnpm run build:typescript\"",
+    "build:babel": "concurrently \"pnpm run build:babel:cjs\" \"pnpm run build:babel:esm\"",
     "build:babel:cjs": "babel ./src -d ./dist/cjs --extensions \".js,.jsx,.ts,.tsx\"",
     "build:babel:esm": "babel ./src -d ./dist/esm --env-name esm --extensions \".js,.jsx,.ts,.tsx\"",
     "build:storybook": "storybook build",
     "build:typescript": "tsc --declaration --emitDeclarationOnly --outDir ./dist/ts",
-    "build:watch": "concurrently \"yarn build:babel:esm -- --watch\" \"yarn build:typescript -- --watch\"",
+    "build:watch": "concurrently \"pnpm run build:babel:esm --watch\" \"pnpm run build:typescript --watch\"",
     "clean": "rimraf ./dist",
     "contributors:add": "all-contributors add",
     "contributors:generate": "all-contributors generate",
     "lint": "prettier --check .",
     "lint:fix": "prettier --write .",
-    "prebuild": "yarn clean",
+    "prebuild": "pnpm run clean",
     "prerelease": "zx scripts/prepublish-checks.mjs",
-    "release": "yarn build && auto shipit",
+    "release": "pnpm run build && auto shipit",
     "storybook": "dotenv -e .env -- storybook dev -p 6006",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -76,6 +77,7 @@
     "babel-loader": "^10.0.0",
     "boxen": "^8.0.1",
     "concurrently": "^9.1.2",
+    "dedent": "0.7.0",
     "dotenv-cli": "^8.0.0",
     "prettier": "^3.5.3",
     "react": "^19.1.0",

@@ -44,7 +44,7 @@ When you navigate between these stories, the Amplitude addon will automatically 
 
 ### Amplitude API Keys (REQUIRED)
 
-The `yarn storybook` process will automatically load your Amplitude API keys from an .env file in the root of this package. Either copy the example .env or add the keys manually to your own .env file.
+The `pnpm run storybook` process will automatically load your Amplitude API keys from an .env file in the root of this package. Either copy the example .env or add the keys manually to your own .env file.
 
 **⚠️ Storybook will not start properly without API keys in your .env file!**
 
@@ -78,10 +78,10 @@ The `yarn storybook` process will automatically load your Amplitude API keys fro
 
 ```bash
 # Start Storybook (automatically loads .env file)
-yarn storybook
+pnpm run storybook
 
 # Build Storybook (good for debugging Storybook configuration)
-yarn build:storybook
+pnpm run build:storybook
 ```
 
 ## Expected Amplitude Events

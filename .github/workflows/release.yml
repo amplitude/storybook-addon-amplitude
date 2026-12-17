@@ -22,11 +22,17 @@ jobs:
         with:
           node-version: 24.x
 
+      - name: Set up pnpm
+        run: |
+          npm install --global --ignore-scripts corepack@0.36.0
+          corepack enable pnpm
+          corepack install
+
       - name: Install dependencies
-        run: yarn install --ignore-scripts
+        run: pnpm install --frozen-lockfile --ignore-scripts
 
       - name: Create Release
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          yarn run release
+          pnpm run release
