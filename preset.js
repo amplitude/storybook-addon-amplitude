@@ -1,7 +1,5 @@
-function managerEntries(entry = []) {
-  return [...entry, require.resolve("./dist/esm/manager")];
-}
+import { fileURLToPath } from "node:url";
 
-module.exports = {
-  managerEntries,
-};
+export function managerEntries(entry = []) {
+  return [...entry, fileURLToPath(new URL("./dist/esm/manager.js", import.meta.url))];
+}
