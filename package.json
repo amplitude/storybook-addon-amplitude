@@ -1,6 +1,6 @@
 {
   "name": "@amplitude/storybook-addon-amplitude",
-  "version": "3.2.1",
+  "version": "3.2.2",
   "description": "A storybook addon to capture events in Amplitude",
   "keywords": [
     "amplitude",
