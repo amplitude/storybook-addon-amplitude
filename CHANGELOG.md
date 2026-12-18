@@ -1,3 +1,15 @@
+# v3.2.2 (Fri Dec 18 2026)
+
+#### 🐛 Bug Fix
+
+- Support Storybook 11 [#93](https://github.com/amplitude/storybook-addon-amplitude/pull/93) ([@jimmynotjim](https://github.com/jimmynotjim))
+
+#### Authors: 1
+
+- Jimmy Wilson ([@jimmynotjim](https://github.com/jimmynotjim))
+
+---
+
 # v3.2.1 (Thu Dec 17 2026)
 
 #### 🐛 Bug Fix
